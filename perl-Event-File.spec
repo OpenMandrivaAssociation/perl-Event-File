@@ -12,6 +12,7 @@ License:	GPL or Artistic
 Group:		Development/Perl
 URL:		https://search.cpan.org/dist/%{module}
 Source0:	ftp://ftp.perl.org/pub/CPAN/modules/by-module/Event/%{module}-%{version}.tar.bz2
+BuildRequires:	make
 BuildRequires:	perl-devel
 BuildRoot:	%{_tmppath}/%{name}-%{version}
 BuildArch:	noarch

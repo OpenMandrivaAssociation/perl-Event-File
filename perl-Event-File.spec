@@ -7,7 +7,7 @@
 Summary:	Mimic the 'tail -f' behaviour using Event
 Name:		%{name}
 Version:	%{version}
-Release:	%mkrel %{rel}
+Release:	%{rel}.1
 License:	GPL or Artistic
 Group:		Development/Perl
 URL:		https://search.cpan.org/dist/%{module}

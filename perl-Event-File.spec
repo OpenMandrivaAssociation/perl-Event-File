@@ -10,7 +10,7 @@ Version:	%{version}
 Release:	%{rel}.1
 License:	GPL or Artistic
 Group:		Development/Perl
-URL:		https://search.cpan.org/dist/%{module}
+URL:		https://metacpan.org/dist/Event-File
 Source0:	ftp://ftp.perl.org/pub/CPAN/modules/by-module/Event/%{module}-%{version}.tar.bz2
 BuildRequires:	make
 BuildRequires:	perl-devel
